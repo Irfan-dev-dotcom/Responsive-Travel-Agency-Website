@@ -1,0 +1,211 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#222;
+color:white;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+}
+
+.nav-links li{
+margin-left:20px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+}
+
+/* Hero Section */
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-text{
+background:rgba(0,0,0,0.5);
+padding:40px;
+border-radius:10px;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:10px 20px;
+background:#ff5722;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+/* Destinations */
+
+.destinations{
+padding:60px 20px;
+text-align:center;
+}
+
+.card-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.card{
+width:250px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+border-radius:10px;
+overflow:hidden;
+background:white;
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.card h3{
+margin:10px;
+}
+
+.card p{
+padding:0 10px 15px;
+}
+
+/* Packages */
+
+.packages{
+background:#f4f4f4;
+padding:60px 20px;
+text-align:center;
+}
+
+.package-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.package{
+background:white;
+padding:30px;
+width:220px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+border-radius:10px;
+}
+
+.package span{
+display:block;
+margin-top:10px;
+font-size:22px;
+color:#ff5722;
+}
+
+/* Testimonials */
+
+.testimonials{
+padding:60px 20px;
+text-align:center;
+}
+
+.testimonial-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.testimonial{
+background:#eee;
+padding:20px;
+width:250px;
+border-radius:10px;
+}
+
+/* Contact */
+
+.contact{
+background:#222;
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+form{
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input, textarea{
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+border:none;
+background:#ff5722;
+color:white;
+border-radius:5px;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:15px;
+background:black;
+color:white;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+.nav-links{
+display:none;
+}
+
+.hero h1{
+font-size:35px;
+}
+
+}
